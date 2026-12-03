@@ -16,3 +16,9 @@ export const getLinesFromFile = (filename: string) => {
 
     return raw.split('\n');
 }
+
+export const getLinesFromFileFullPath = (fullPath: string) => {
+    const raw = readFileSync(fullPath, 'utf-8');
+
+    return raw.split('\n');
+}

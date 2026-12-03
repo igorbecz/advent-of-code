@@ -1,6 +1,7 @@
 
 //red (r), orange (o), yellow (y), green (g), blue (b), and violet (v)
 import {getLinesFromFile} from "../../utils/getLinesFromFile";
+import {pathToFileURL} from "node:url";
 
 const WAYPOINTS_MAP = {
     'r': 'o',
@@ -105,7 +106,7 @@ export const part2 = (line: string) => {
     return calculateDistance(rearrangeProgram(line));
 }
 
-if (require.main === module) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
     const lines = getLinesFromFile('input.txt');
     const program = lines[0];
 
