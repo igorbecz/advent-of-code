@@ -87,4 +87,28 @@ describe('day3', () => {
         const map = parseMap(lines);
         expect(calculateSquares(map, true)).toEqual(1);
     });
+
+    test('sq rotated 5, map 1', () => {
+        const lines = getLinesFromFileFullPath(`${PATH_TO_SAMPLES}/sq_rot_5_1.txt`);
+        const map = parseMap(lines);
+        expect(calculateSquares(map, true)).toEqual(5);
+    });
+
+    test('sq rotated 6, map 1', () => {
+        const lines = getLinesFromFileFullPath(`${PATH_TO_SAMPLES}/sq_rot_6_1.txt`);
+        const map = parseMap(lines);
+        expect(calculateSquares(map, true)).toEqual(6);
+    });
+
+    test('sq rotated 6, map 1', () => {
+        const lines = getLinesFromFileFullPath(`${PATH_TO_SAMPLES}/sq_rot_6_2.txt`);
+        const map = parseMap(lines);
+        expect(calculateSquares(map, true)).toEqual(6);
+    });
+
+    test('sq rotated 196, map 1', () => {
+        const lines = getLinesFromFileFullPath(`${PATH_TO_SAMPLES}/sq_rot_196_1.txt`);
+        const map = parseMap(lines);
+        expect(calculateSquares(map, true)).toEqual(196);
+    });
 });
